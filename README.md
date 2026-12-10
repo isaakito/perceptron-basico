@@ -1,15 +1,15 @@
-# Perceptron basico — compuerta logica AND
+# Perceptrón básico — compuerta lógica AND
 
-Implementacion desde cero de un **perceptron**, el modelo mas simple de red neuronal, entrenado para aprender la compuerta logica AND. Sin librerias externas: solo Python puro.
+Implementación desde cero de un **perceptrón**, el modelo más simple de red neuronal, entrenado para aprender la compuerta lógica AND. Sin librerías externas: solo Python puro.
 
-El objetivo es demostrar el funcionamiento interno del aprendizaje automatico: pesos, sesgo, funcion de activacion escalon y la regla de aprendizaje del perceptron.
+El objetivo es demostrar el funcionamiento interno del aprendizaje automático: pesos, sesgo, función de activación escalón y la regla de aprendizaje del perceptrón.
 
-## Como funciona
+## Cómo funciona
 
 1. Los pesos (`w1`, `w2`) y el sesgo (`b`) inician en 0.
 2. Para cada ejemplo se calcula `z = w1*x1 + w2*x2 + b`.
-3. La funcion de activacion devuelve `1` si `z >= 0`, si no `0`.
-4. Si la prediccion falla, se ajustan los pesos con la regla:
+3. La función de activación devuelve `1` si `z >= 0`; de lo contrario, `0`.
+4. Si la predicción falla, se ajustan los pesos con la regla:
    `w = w + (error * x)` y `b = b + error`.
 5. El proceso se repite hasta que no hay errores.
 
@@ -33,12 +33,12 @@ python perceptron_and.py
 
 ## Conceptos practicados
 
-- Perceptron y neurona artificial
+- Perceptrón y neurona artificial
 - Pesos y sesgo
-- Funcion de activacion escalon
-- Regla de aprendizaje del perceptron
+- Función de activación escalón
+- Regla de aprendizaje del perceptrón
 - Convergencia sobre datos linealmente separables
 
 ## Autor
 
-**Isaac Aparicio Bravo** — Estudiante de Ingenieria en Ciencias de la Computacion.
+**Isaac Aparicio Bravo** — Estudiante de Ingeniería en Ciencias de la Computación.
